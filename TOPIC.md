@@ -22,7 +22,7 @@ Why do repeated keys (`?a=1&a=2`) come back as an array in one framework and las
 
 ## Delivery
 
-<!-- Keep one line as plain text, delete the rest. Default: static site. -->
+<!-- Delete the two lines you don't use, leaving one plain-text line. Default: static site. -->
 - static site — detailed write-up page + README, no hands-on widgets
 - interactive — static site plus try-it elements bound to the concept
 - cli — terminal-native tech: command transcript + output instead of a page
@@ -33,7 +33,7 @@ Why do repeated keys (`?a=1&a=2`) come back as an array in one framework and las
 
 ## Origin link
 
-<!-- Repo, PR, or file where you encountered it, e.g. https://github.com/you/repo/blob/main/path/to/file.ts -->
+<!-- Repo, PR, or file where you encountered it, e.g. https://github.com/you/repo/blob/<sha>/path/to/file.ts — resolve to a commit SHA and cite file:line against it. -->
 
 ## What I think happens
 
