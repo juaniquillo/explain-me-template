@@ -18,11 +18,13 @@ The agent reads `prompt.md` itself and fills `TOPIC.md` with you.
 2. Fill `TOPIC.md` (short or long, as needed) — or leave it blank and the agent fills it with you
 3. Fill tech-specific `AGENTS.md` under `## Per-topic overrides`
 4. Start the lesson (see above)
-5. Build the `src/` demo (one concept, one primary run command, deps with versions + why)
+5. Build the `src/` demo (one concept, one serving story, deps with versions + why)
 6. Fill `README.md` explanation sections below
 7. Append `SESSION.md` per round, copy `LOG-ENTRY.md` row into your central log, write `BACKPORT.md` last
 
 ## Explanation format (fill per-topic)
+
+`**Live demo:** <url>` — web lessons only, directly under the title. With nothing deployed, write `**Live demo:** none — build `<cmd>`, serve `<dir>``. CLI lessons omit it. Lesson READMEs omit `## Files`.
 
 ### What
 One paragraph: what is this tech?
@@ -31,10 +33,13 @@ One paragraph: what is this tech?
 Why does it exist / what problem does it solve?
 
 ### How demo works
-What the `src/` demo shows. Then: `sh` fence with run + verify commands, env line (runtime version, deps, `.env` or none), and build-output (servable) or no-build (CLI) statement.
+What the `src/` demo shows. Then: `sh` fence with the run command, env line (runtime version, deps, `.env` or none), and build-output (servable) or no-build (CLI) statement.
+
+### Verified
+The commands run on a clean checkout, one line of result each: build, serve + `curl`, typecheck/lint, plus any assertions the build makes. Evidence, not narrative.
 
 ### Gotchas
-Answer the confusions in `TOPIC.md` explicitly, as dash bullets with `file:line` refs. Edge cases, common mistakes.
+Answer the confusions in `TOPIC.md` explicitly, as dash bullets with `file:line` refs pinned to the origin commit. Edge cases, common mistakes.
 
 ### Sources
 In order: (1) `src/<demo>` (this repo — the thing being explained), (2) origin link from `TOPIC.md`, (3) docs actually consulted.
