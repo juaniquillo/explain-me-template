@@ -19,6 +19,7 @@ Verify by execution before calling it done: build, serve + curl, typecheck — o
 - `How demo works`: `sh` fence with run + verify commands, env line (runtime version, deps, `.env` or none), build-output (servable) or no-build (CLI) statement.
 - `Gotchas`: dash bullets with `file:line` refs answering the `TOPIC.md` confusions explicitly.
 - `Sources` order: (1) `src/<demo>` (this repo), (2) origin link, (3) docs consulted.
+- `BACKPORT.md`: required at the end of every lesson. Template changes you would make, each with a target file and replacement text, plus what the lesson shipped and what you chose not to propose. Missing file = lesson not done.
 - Audience: technical outsider. Never explain general programming; always explain stack-local context.
 
 ## Per-topic overrides

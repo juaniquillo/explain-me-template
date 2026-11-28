@@ -20,7 +20,7 @@ The agent reads `prompt.md` itself and fills `TOPIC.md` with you.
 4. Start the lesson (see above)
 5. Build the `src/` demo (one concept, one primary run command, deps with versions + why)
 6. Fill `README.md` explanation sections below
-7. Append `SESSION.md` per round, copy `LOG-ENTRY.md` row into your central log
+7. Append `SESSION.md` per round, copy `LOG-ENTRY.md` row into your central log, write `BACKPORT.md` last
 
 ## Explanation format (fill per-topic)
 
@@ -42,6 +42,9 @@ In order: (1) `src/<demo>` (this repo — the thing being explained), (2) origin
 ### Template friction
 What felt missing or awkward in this template while doing this lesson?
 
+### Backport
+`BACKPORT.md` — the template changes this lesson suggests. Required even when the answer is "nothing".
+
 ## Files
 
 - `prompt.md` — universal first prompt (does not change per-topic)
@@ -49,6 +52,7 @@ What felt missing or awkward in this template while doing this lesson?
 - `AGENTS.md` — base instructions, plus tech-specific notes in each lesson
 - `SESSION.md` — running session log, appended per round
 - `LOG-ENTRY.md` — table row snippet for central log (the pointer; transcript stays in `SESSION.md`)
+- `BACKPORT.md` — template changes this lesson proposes (target file + replacement text per change). Written last; missing = not done.
 - `src/README.md` — demo rules
 
 ## Evolving this template
@@ -56,4 +60,5 @@ What felt missing or awkward in this template while doing this lesson?
 To make that easy:
 - Keep this template minimal — don't add tech-specific stuff here
 - When something feels missing in a lesson, note it in that lesson's README under `### Template friction`
+- Every lesson writes `BACKPORT.md` last (proposal, not patch — target file + replacement text + evidence). After the lesson is done, inspect its `BACKPORT.md` here and backport what generalizes.
 - Every ~3 lessons, backport common fixes here

@@ -20,10 +20,11 @@ Plus always: gotchas / edge cases — answer the confusions in `TOPIC.md` explic
 
 Then:
 1. Build a minimal demo in `src/` following `src/README.md` (one concept, one primary run command, minimal deps with versions + why each is needed, env requirements recorded), plus the `Delivery` vehicle from `TOPIC.md` (default: static site).
-2. Fill `README.md` sections following the conformance rules in `AGENTS.md`: What / Why / How demo works / Gotchas / Sources (+ Template friction).
+2. Fill `README.md` sections following the conformance rules in `AGENTS.md`: What / Why / How demo works / Gotchas / Sources (+ Template friction + Backport).
 3. Fill tech-specific notes in `AGENTS.md` under `## Per-topic overrides`.
 4. Append the session to `SESSION.md` (one entry per prompt/response round).
 5. Propose a 2-3 line human summary for `LOG-ENTRY.md`.
 6. End by asking how the template can improve, and write it in `README.md` under `### Template friction`.
+7. Write `BACKPORT.md` before you call the lesson done. No exceptions, including a lesson with nothing to propose (write the file saying so and why). One section per improvement, each with the template file it targets and the replacement text, then what you deliberately did not propose. A lesson without `BACKPORT.md` is not finished.
 
-Keep explanations concrete and tied to the demo. Generated artifacts must be reproducible (generating script committed + documented, true source marked). Verify by execution before calling it done: build, serve + curl, typecheck — on a clean checkout, not just the dev server.
+Keep explanations concrete and tied to the demo. Generated artifacts must be reproducible (generating script committed + documented, true source marked). Verify by execution before calling it done: build, serve + curl, typecheck — on a clean checkout, not just the dev server. Write `BACKPORT.md` last; the lesson is not done without it.
